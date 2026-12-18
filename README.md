@@ -3,7 +3,7 @@
 ## Project Overview
 
 This project focuses on predicting property prices using machine learning techniques.
-"The target variable, PropPrice, represents property sale prices in US Dollars (USD)."
+The target variable, PropPrice, represents property sale prices in US Dollars (USD).
 The objective is to analyze real estate data, identify important factors influencing property prices, and develop predictive models to estimate property sale prices.
 
 The project follows an end-to-end machine learning workflow, including data preprocessing, exploratory data analysis, feature engineering, dimensionality reduction, model development, evaluation, and prediction.
